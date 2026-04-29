@@ -14,17 +14,20 @@ The core insight is that legal documents are high-signal but low-volume text. A 
 
 ## Screenshots
 
-| Upload & Classification | Key Terms Extraction |
-|------------------------|----------------------|
-| ![Upload](screenshots/Screenshot%202026-04-29%20at%204.29.31%20PM.png) | ![Classification](screenshots/Screenshot%202026-04-29%20at%204.29.40%20PM.png) |
+**Upload & Document Classification**
+![Upload](screenshots/01-upload.png)
 
-| Risk Analysis | Clause Detail |
-|--------------|---------------|
-| ![Risk](screenshots/Screenshot%202026-04-29%20at%204.29.59%20PM.png) | ![Clause](screenshots/Screenshot%202026-04-29%20at%204.30.01%20PM.png) |
+**Key Terms Extraction**
+![Key Terms](screenshots/02-classification.png)
 
-| Document Q&A (RAG) |
-|--------------------|
-| ![Query](screenshots/Screenshot%202026-04-29%20at%204.30.05%20PM.png) |
+**Structured Term Categories**
+![Term Categories](screenshots/03-key-terms.png)
+
+**Risk Analysis — Flagged Clauses**
+![Risk Analysis](screenshots/04-risk-analysis.png)
+
+**RAG Document Q&A**
+![Query](screenshots/05-query.png)
 
 ---
 
