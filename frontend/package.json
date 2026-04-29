@@ -1,0 +1,40 @@
+{
+  "name": "legal-doc-ui",
+  "description": "LexisNexis Protégé Demo — React/TypeScript frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev":        "vite --host 0.0.0.0 --port 5173",
+    "start":      "vite --host 0.0.0.0 --port 5173",
+    "build":      "tsc -b && vite build",
+    "preview":    "vite preview --port 5173",
+    "lint":       "eslint . --ext ts,tsx --max-warnings 0",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "axios":           "^1.15.2",
+    "lucide-react":    "^1.14.0",
+    "react":           "^19.2.5",
+    "react-dom":       "^19.2.5",
+    "react-router-dom":"^7.14.2"
+  },
+  "devDependencies": {
+    "@eslint/js":              "^10.0.1",
+    "@types/node":             "^24.12.2",
+    "@types/react":            "^19.2.14",
+    "@types/react-dom":        "^19.2.3",
+    "@vitejs/plugin-react":    "^6.0.1",
+    "autoprefixer":            "^10.5.0",
+    "eslint":                  "^10.2.1",
+    "eslint-plugin-react-hooks":"^7.1.1",
+    "eslint-plugin-react-refresh":"^0.5.2",
+    "globals":                 "^17.5.0",
+    "postcss":                 "^8.5.12",
+    "tailwindcss":             "^3.4.19",
+    "typescript":              "~6.0.2",
+    "typescript-eslint":       "^8.58.2",
+    "vite":                    "^8.0.10"
+  },
+  "engines": { "node": ">=18.0.0" }
+}

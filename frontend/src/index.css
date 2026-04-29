@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Roboto:wght@400;500;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { @apply scroll-smooth; }
+  body { @apply bg-slate-50 dark:bg-slate-950 text-gray-900 dark:text-gray-100 font-body antialiased m-0; }
+  #root { @apply w-full min-h-screen; }
+}
+
+@layer components {
+  .card {
+    @apply bg-white dark:bg-slate-800 rounded-xl border border-gray-200 dark:border-slate-700 shadow-card;
+  }
+  .btn-primary {
+    @apply bg-brand-900 hover:bg-brand-800 disabled:opacity-40 disabled:cursor-not-allowed
+           text-white text-sm font-semibold px-4 py-2.5 rounded-lg transition-colors
+           flex items-center justify-center gap-2;
+  }
+  .btn-ghost {
+    @apply border border-gray-300 dark:border-slate-600 text-gray-700 dark:text-gray-300
+           hover:bg-gray-100 dark:hover:bg-slate-700 text-sm font-medium px-4 py-2.5
+           rounded-lg transition-colors flex items-center justify-center gap-2;
+  }
+  .badge {
+    @apply text-xs font-semibold px-2.5 py-0.5 rounded-full;
+  }
+  .tab-btn {
+    @apply flex items-center gap-2 px-5 py-3 text-sm font-medium whitespace-nowrap border-b-2 transition-colors;
+  }
+  .tab-active {
+    @apply border-brand-500 text-brand-700 dark:text-brand-300 bg-white dark:bg-slate-800;
+  }
+  .tab-idle {
+    @apply border-transparent text-gray-500 dark:text-slate-400 hover:text-gray-700 dark:hover:text-gray-300;
+  }
+}
+
+@layer utilities {
+  .scrollbar-thin { scrollbar-width: thin; }
+}
